@@ -1,0 +1,101 @@
+body {
+
+    font-family: Arial;
+    background-color: #f2f6ff;
+    text-align: center;
+    padding:20px;
+
+}
+
+
+h1,h2 {
+
+    color:#2c3e50;
+
+}
+
+
+input {
+
+    width:250px;
+    padding:10px;
+    margin:10px;
+    border-radius:5px;
+    border:1px solid gray;
+
+}
+
+
+button {
+
+    background-color:#3498db;
+    color:white;
+    padding:10px;
+    border:none;
+    width:150px;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+
+button:hover {
+
+    background-color:#2980b9;
+
+}
+
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+    border: none; /* Removed border */
+}
+
+th, td {
+    padding: 10px;
+    border: none; /* Removed border */
+}
+
+td {
+
+    padding:10px;
+    border:1px solid gray;
+
+}
+
+
+/* High BP rows */
+
+.high {
+
+    background: red;
+    color: white;
+    font-weight: bold;
+
+}
+
+
+/* Recent logs */
+
+ul{
+
+    list-style:none;
+    width:50%;
+    margin:auto;
+    padding:0;
+
+}
+
+
+li{
+
+    background:white;
+    margin:5px;
+    padding:10px;
+    border-radius:5px;
+    box-shadow:0px 0px 5px gray;
+
+}
